@@ -6811,7 +6811,7 @@ categories:
           - url: https://github.com/loglux/authmcp-gateway
             description: "Secure authentication proxy for MCP servers with JWT auth"
           - url: https://github.com/scalekit-inc/scalekit-mcp-server
-            description: "Model Context Protocol server for Scalekit"
+            description: Per-user OAuth and connector catalog via MCP.
           - url: https://github.com/icoretech/warden-mcp
             description: "Vaultwarden / Bitwarden MCP server for credential-aware AI agents"
           - url: https://github.com/CakeRepository/1Password-MCP
